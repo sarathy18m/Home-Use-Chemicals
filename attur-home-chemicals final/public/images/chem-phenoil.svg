@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <rect width="320" height="320" rx="24" fill="#ECFDF5"/>
+  <ellipse cx="160" cy="276" rx="68" ry="12" fill="#065F46" opacity="0.12"/>
+  <!-- Handle & Bottle -->
+  <path d="M128 52 H192 V74 H128 Z" fill="#047857"/>
+  <rect x="136" y="38" width="48" height="18" rx="4" fill="#065F46"/>
+  <path d="M112 96 C112 80 126 72 160 72 C194 72 208 80 208 96 L216 254 C216 266 206 272 194 272 H126 C114 272 104 266 104 254 Z" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="4"/>
+  <!-- Label -->
+  <rect x="118" y="126" width="84" height="106" rx="10" fill="#10B981"/>
+  <circle cx="160" cy="164" r="20" fill="#FFFFFF" opacity="0.92"/>
+  <path d="M160 150 L170 166 H150 Z" fill="#047857"/>
+  <path d="M160 158 L173 176 H147 Z" fill="#065F46"/>
+  <rect x="134" y="196" width="52" height="8" rx="4" fill="#ECFDF5"/>
+  <rect x="142" y="210" width="36" height="6" rx="3" fill="#A7F3D0"/>
+</svg>

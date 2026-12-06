@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <rect width="320" height="320" rx="24" fill="#FEF2F2"/>
+  <ellipse cx="160" cy="276" rx="68" ry="12" fill="#991B1B" opacity="0.14"/>
+  <!-- Angled safety bottle -->
+  <rect x="140" y="38" width="40" height="22" rx="4" fill="#B91C1C"/>
+  <path d="M132 60 H188 L194 94 C208 106 214 126 214 148 V252 C214 265 204 272 190 272 H130 C116 272 106 265 106 252 V148 C106 126 112 106 126 94 Z" fill="#DC2626"/>
+  <!-- Label with warning triangle -->
+  <rect x="120" y="138" width="80" height="96" rx="10" fill="#FFFFFF"/>
+  <path d="M160 152 L182 190 H138 Z" fill="#FEF08A" stroke="#DC2626" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="160" y1="165" x2="160" y2="177" stroke="#991B1B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="160" cy="183" r="2" fill="#991B1B"/>
+  <rect x="134" y="202" width="52" height="8" rx="4" fill="#991B1B"/>
+  <rect x="142" y="216" width="36" height="6" rx="3" fill="#FCA5A5"/>
+</svg>

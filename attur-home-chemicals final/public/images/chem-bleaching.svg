@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <rect width="320" height="320" rx="24" fill="#EFF6FF"/>
+  <ellipse cx="160" cy="276" rx="76" ry="12" fill="#1E40AF" opacity="0.14"/>
+  <!-- Bucket / Pouch -->
+  <path d="M98 106 H222 L208 258 C207 266 200 272 192 272 H128 C120 272 113 266 112 258 Z" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+  <rect x="92" y="88" width="136" height="22" rx="8" fill="#2563EB"/>
+  <path d="M102 96 C102 58 218 58 218 96" stroke="#1D4ED8" stroke-width="5" fill="none"/>
+  <!-- Label -->
+  <rect x="118" y="136" width="84" height="92" rx="10" fill="#DBEAFE"/>
+  <circle cx="160" cy="168" r="18" fill="#2563EB"/>
+  <path d="M160 156 L163 165 L172 168 L163 171 L160 180 L157 171 L148 168 L157 165 Z" fill="#FFFFFF"/>
+  <rect x="132" y="196" width="56" height="8" rx="4" fill="#1E40AF"/>
+  <rect x="140" y="210" width="40" height="6" rx="3" fill="#60A5FA"/>
+</svg>
